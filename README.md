@@ -192,3 +192,17 @@ class TriEnergyDispatch:
             p_ref = {'turbine': 35.0, 'wave': 10.0, 'teng': 5.0}
 
         return p_ref, mode
+
+## 许可证
+
+- 代码部分：Apache-2.0
+- 硬件设计：CERN-OHL-P-2.0
+
+## 参与贡献
+
+欢迎提交 Issue 和 Pull Request！
+
+1. Fork 本仓库
+2. 创建特性分支
+3. 提交更改 (`git commit -s -m 'feat: add feature'`)
+4. 发起 Pull Request
